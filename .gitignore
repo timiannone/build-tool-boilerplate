@@ -7,3 +7,10 @@ dist
 ._*
 .Spotlight-V100
 .Trashes
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+.env*
+!.env.example
